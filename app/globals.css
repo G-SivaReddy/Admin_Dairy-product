@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8fc; color: #172b4d; font-family: Arial, Helvetica, sans-serif; }
+button, input, select { font: inherit; }
+.panel { background: white; border: 1px solid #dce5f0; border-radius: 16px; padding: 24px; }
+.field { border: 1px solid #d6dfeb; border-radius: 7px; padding: 12px 14px; background: white; color: #172b4d; }
+.btn { border-radius: 7px; padding: 11px 18px; color: white; font-weight: 600; }
+.muted { color: #718096; }
